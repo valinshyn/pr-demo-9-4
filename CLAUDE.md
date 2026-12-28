@@ -2,6 +2,8 @@
 
 Project etiquette for this repo. Claude reads this on startup.
 
+@AGENTS.md
+
 ## Git
 - Commits in Conventional Commits format: `type(scope): description`
   (`feat`, `fix`, `docs`, `refactor`, `test`, `chore`).
